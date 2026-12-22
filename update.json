@@ -1,0 +1,11 @@
+{
+  "versionCode": 484,
+  "versionName": "19.86",
+  "apk": "mc2check-19.86.apk",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/yuzhji/mc2check-updates@master/mc2check-19.86.apk",
+  "apkApiUrl": "https://api.github.com/repos/yuzhji/mc2check-updates/contents/mc2check-19.86.apk?ref=master",
+  "size": 525473,
+  "sha256": "482b924116712a62f7795c2c29889e8eda8a120fba91b5e124b6bd108f443b61",
+  "notes": "牧场号查询 19.86：粘贴框旁增加输入ID按钮；放虫支持粘贴ID、ID列表和全部加入；ID文件下拉不变灰；修复后台运行被回前台重载打断。",
+  "minVersionCode": 1
+}
